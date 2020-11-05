@@ -41,7 +41,7 @@ Develop Update:
     - master
   when: manual
 ```
-* Create the local _prerequisites.yml_ playbook in your _config-repo_. There you can execute all tasks needed for the actual installation - for example cloning the box or loading ansible rolls from the Ansible-Galaxy.
+* Create the local _prerequisites.yml_ playbook in your _config-repo_. There you can execute all tasks needed for the actual installation - for example cloning the box or loading ansible roles from the Ansible-Galaxy.
 ```
 ---
 - hosts: all
