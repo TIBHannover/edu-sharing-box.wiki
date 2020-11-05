@@ -79,4 +79,4 @@ another-group:
     your.other.host.org:
       ...
 ```
-* Now you should be able to execute the installation via the gitlab-ci of your _config-repo_ -> go to <URL OF YOUR config-repo>/pipelines/latest and click the Update-Button
+* Now you should be able to execute the installation via the gitlab-ci of your _config-repo_ -> go to "[URL OF YOUR config-repo]/pipelines/latest and click the Update-Button
